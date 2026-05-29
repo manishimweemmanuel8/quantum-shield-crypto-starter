@@ -1,4 +1,4 @@
-package dev.emma.quantumshield.sample;
+package dev.rukoni.quantumshield.sample;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.transaction.annotation.Transactional;

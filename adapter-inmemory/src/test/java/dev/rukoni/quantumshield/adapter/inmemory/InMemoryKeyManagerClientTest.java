@@ -1,6 +1,6 @@
-package dev.emma.quantumshield.adapter.inmemory;
+package dev.rukoni.quantumshield.adapter.inmemory;
 
-import dev.emma.quantumshield.spi.StreamKeyHandle;
+import dev.rukoni.quantumshield.spi.StreamKeyHandle;
 import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;

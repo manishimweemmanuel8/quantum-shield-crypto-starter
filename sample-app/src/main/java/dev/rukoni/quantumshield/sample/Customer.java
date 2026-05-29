@@ -1,7 +1,7 @@
-package dev.emma.quantumshield.sample;
+package dev.rukoni.quantumshield.sample;
 
-import dev.emma.quantumshield.EphemeralSecure;
-import dev.emma.quantumshield.jpa.EphemeralSecureStringConverter;
+import dev.rukoni.quantumshield.EphemeralSecure;
+import dev.rukoni.quantumshield.jpa.EphemeralSecureStringConverter;
 import jakarta.persistence.Column;
 import jakarta.persistence.Convert;
 import jakarta.persistence.Entity;

@@ -1,9 +1,9 @@
-package dev.emma.quantumshield.jpa;
+package dev.rukoni.quantumshield.jpa;
 
-import dev.emma.quantumshield.adapter.inmemory.InMemoryKeyManagerClient;
-import dev.emma.quantumshield.crypto.AesGcmEphemeralCryptoEngine;
-import dev.emma.quantumshield.internal.StreamRegistry;
-import dev.emma.quantumshield.spi.EncryptionContext;
+import dev.rukoni.quantumshield.adapter.inmemory.InMemoryKeyManagerClient;
+import dev.rukoni.quantumshield.crypto.AesGcmEphemeralCryptoEngine;
+import dev.rukoni.quantumshield.internal.StreamRegistry;
+import dev.rukoni.quantumshield.spi.EncryptionContext;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

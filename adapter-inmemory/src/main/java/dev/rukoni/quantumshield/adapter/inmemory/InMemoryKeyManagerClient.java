@@ -1,7 +1,7 @@
-package dev.emma.quantumshield.adapter.inmemory;
+package dev.rukoni.quantumshield.adapter.inmemory;
 
-import dev.emma.quantumshield.spi.KeyManagerClient;
-import dev.emma.quantumshield.spi.StreamKeyHandle;
+import dev.rukoni.quantumshield.spi.KeyManagerClient;
+import dev.rukoni.quantumshield.spi.StreamKeyHandle;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

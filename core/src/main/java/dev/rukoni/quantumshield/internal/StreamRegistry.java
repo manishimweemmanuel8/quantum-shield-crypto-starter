@@ -1,6 +1,6 @@
-package dev.emma.quantumshield.internal;
+package dev.rukoni.quantumshield.internal;
 
-import dev.emma.quantumshield.spi.KeyManagerClient;
+import dev.rukoni.quantumshield.spi.KeyManagerClient;
 
 import java.util.UUID;
 

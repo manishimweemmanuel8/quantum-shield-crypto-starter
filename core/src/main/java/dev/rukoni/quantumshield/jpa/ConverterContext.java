@@ -1,6 +1,6 @@
-package dev.emma.quantumshield.jpa;
+package dev.rukoni.quantumshield.jpa;
 
-import dev.emma.quantumshield.spi.EncryptionContext;
+import dev.rukoni.quantumshield.spi.EncryptionContext;
 
 /**
  * Thread-local hint set by Hibernate event listeners before a field-level

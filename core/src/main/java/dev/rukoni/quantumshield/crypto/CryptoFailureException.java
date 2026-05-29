@@ -1,4 +1,4 @@
-package dev.emma.quantumshield.crypto;
+package dev.rukoni.quantumshield.crypto;
 
 public class CryptoFailureException extends RuntimeException {
     public CryptoFailureException(String msg) { super(msg); }

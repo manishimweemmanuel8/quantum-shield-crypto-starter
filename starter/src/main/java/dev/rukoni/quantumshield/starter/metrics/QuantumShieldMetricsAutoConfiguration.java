@@ -1,11 +1,11 @@
-package dev.emma.quantumshield.starter.metrics;
+package dev.rukoni.quantumshield.starter.metrics;
 
-import dev.emma.quantumshield.crypto.AesGcmEphemeralCryptoEngine;
-import dev.emma.quantumshield.internal.StreamRegistry;
-import dev.emma.quantumshield.jpa.EphemeralCryptoEngineHolder;
-import dev.emma.quantumshield.spi.EphemeralCryptoEngine;
-import dev.emma.quantumshield.spi.KeyManagerClient;
-import dev.emma.quantumshield.starter.QuantumShieldAutoConfiguration;
+import dev.rukoni.quantumshield.crypto.AesGcmEphemeralCryptoEngine;
+import dev.rukoni.quantumshield.internal.StreamRegistry;
+import dev.rukoni.quantumshield.jpa.EphemeralCryptoEngineHolder;
+import dev.rukoni.quantumshield.spi.EphemeralCryptoEngine;
+import dev.rukoni.quantumshield.spi.KeyManagerClient;
+import dev.rukoni.quantumshield.starter.QuantumShieldAutoConfiguration;
 import io.micrometer.core.instrument.MeterRegistry;
 import org.springframework.boot.autoconfigure.AutoConfiguration;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnClass;

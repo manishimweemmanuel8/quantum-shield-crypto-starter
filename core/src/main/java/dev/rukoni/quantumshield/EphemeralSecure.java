@@ -1,4 +1,4 @@
-package dev.emma.quantumshield;
+package dev.rukoni.quantumshield;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;

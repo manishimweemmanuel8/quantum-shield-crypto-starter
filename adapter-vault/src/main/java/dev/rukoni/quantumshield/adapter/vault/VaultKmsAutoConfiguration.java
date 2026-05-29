@@ -1,7 +1,7 @@
-package dev.emma.quantumshield.adapter.vault;
+package dev.rukoni.quantumshield.adapter.vault;
 
-import dev.emma.quantumshield.spi.KeyManagerClient;
-import dev.emma.quantumshield.starter.QuantumShieldProperties;
+import dev.rukoni.quantumshield.spi.KeyManagerClient;
+import dev.rukoni.quantumshield.starter.QuantumShieldProperties;
 import org.springframework.boot.autoconfigure.AutoConfiguration;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnClass;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;

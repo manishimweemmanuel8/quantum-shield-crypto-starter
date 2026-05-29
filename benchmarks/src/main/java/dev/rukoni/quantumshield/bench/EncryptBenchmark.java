@@ -1,10 +1,10 @@
-package dev.emma.quantumshield.bench;
+package dev.rukoni.quantumshield.bench;
 
-import dev.emma.quantumshield.adapter.inmemory.InMemoryKeyManagerClient;
-import dev.emma.quantumshield.crypto.AesGcmEphemeralCryptoEngine;
-import dev.emma.quantumshield.internal.StreamRegistry;
-import dev.emma.quantumshield.spi.EncryptedPayload;
-import dev.emma.quantumshield.spi.EncryptionContext;
+import dev.rukoni.quantumshield.adapter.inmemory.InMemoryKeyManagerClient;
+import dev.rukoni.quantumshield.crypto.AesGcmEphemeralCryptoEngine;
+import dev.rukoni.quantumshield.internal.StreamRegistry;
+import dev.rukoni.quantumshield.spi.EncryptedPayload;
+import dev.rukoni.quantumshield.spi.EncryptionContext;
 import org.openjdk.jmh.annotations.*;
 
 import java.util.concurrent.TimeUnit;

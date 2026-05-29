@@ -1,7 +1,7 @@
-package dev.emma.quantumshield.starter.actuator;
+package dev.rukoni.quantumshield.starter.actuator;
 
-import dev.emma.quantumshield.internal.StreamRegistry;
-import dev.emma.quantumshield.spi.KeyManagerClient;
+import dev.rukoni.quantumshield.internal.StreamRegistry;
+import dev.rukoni.quantumshield.spi.KeyManagerClient;
 import org.springframework.boot.actuate.autoconfigure.endpoint.condition.ConditionalOnAvailableEndpoint;
 import org.springframework.boot.actuate.health.HealthIndicator;
 import org.springframework.boot.autoconfigure.AutoConfiguration;

@@ -1,4 +1,4 @@
-package dev.emma.quantumshield.spi;
+package dev.rukoni.quantumshield.spi;
 
 import net.jqwik.api.ForAll;
 import net.jqwik.api.Property;

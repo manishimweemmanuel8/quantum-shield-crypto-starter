@@ -1,7 +1,7 @@
-package dev.emma.quantumshield.starter.actuator;
+package dev.rukoni.quantumshield.starter.actuator;
 
-import dev.emma.quantumshield.internal.RotationLog;
-import dev.emma.quantumshield.internal.StreamRegistry;
+import dev.rukoni.quantumshield.internal.RotationLog;
+import dev.rukoni.quantumshield.internal.StreamRegistry;
 import org.springframework.boot.actuate.endpoint.annotation.Endpoint;
 import org.springframework.boot.actuate.endpoint.annotation.ReadOperation;
 

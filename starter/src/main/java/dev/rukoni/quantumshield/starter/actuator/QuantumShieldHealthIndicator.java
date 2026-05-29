@@ -1,8 +1,8 @@
-package dev.emma.quantumshield.starter.actuator;
+package dev.rukoni.quantumshield.starter.actuator;
 
-import dev.emma.quantumshield.internal.StreamRegistry;
-import dev.emma.quantumshield.spi.KeyManagerClient;
-import dev.emma.quantumshield.spi.StreamKeyHandle;
+import dev.rukoni.quantumshield.internal.StreamRegistry;
+import dev.rukoni.quantumshield.spi.KeyManagerClient;
+import dev.rukoni.quantumshield.spi.StreamKeyHandle;
 import org.springframework.boot.actuate.health.Health;
 import org.springframework.boot.actuate.health.HealthIndicator;
 

@@ -10,9 +10,9 @@ Static-key field encryption (Jasypt, hand-rolled converters) means one key leak 
 
 ```kotlin
 dependencies {
-    implementation("dev.emma:starter:1.0.0")
-    runtimeOnly("dev.emma:adapter-vault:1.0.0")     // production
-    // implementation("dev.emma:adapter-inmemory:1.0.0") // dev/tests only
+    implementation("dev.rukoni:starter:1.0.0")
+    runtimeOnly("dev.rukoni:adapter-vault:1.0.0")     // production
+    // implementation("dev.rukoni:adapter-inmemory:1.0.0") // dev/tests only
 }
 ```
 

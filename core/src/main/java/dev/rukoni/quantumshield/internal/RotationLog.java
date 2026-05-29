@@ -1,4 +1,4 @@
-package dev.emma.quantumshield.internal;
+package dev.rukoni.quantumshield.internal;
 
 import java.time.Instant;
 import java.util.ArrayDeque;

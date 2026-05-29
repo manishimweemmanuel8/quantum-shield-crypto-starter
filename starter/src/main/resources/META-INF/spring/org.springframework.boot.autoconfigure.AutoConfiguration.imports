@@ -1,4 +1,4 @@
-dev.emma.quantumshield.starter.InMemoryKmsAutoConfiguration
-dev.emma.quantumshield.starter.metrics.QuantumShieldMetricsAutoConfiguration
-dev.emma.quantumshield.starter.QuantumShieldAutoConfiguration
-dev.emma.quantumshield.starter.actuator.QuantumShieldActuatorAutoConfiguration
+dev.rukoni.quantumshield.starter.InMemoryKmsAutoConfiguration
+dev.rukoni.quantumshield.starter.metrics.QuantumShieldMetricsAutoConfiguration
+dev.rukoni.quantumshield.starter.QuantumShieldAutoConfiguration
+dev.rukoni.quantumshield.starter.actuator.QuantumShieldActuatorAutoConfiguration

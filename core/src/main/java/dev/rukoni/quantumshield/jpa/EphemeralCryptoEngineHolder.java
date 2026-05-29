@@ -1,6 +1,6 @@
-package dev.emma.quantumshield.jpa;
+package dev.rukoni.quantumshield.jpa;
 
-import dev.emma.quantumshield.spi.EphemeralCryptoEngine;
+import dev.rukoni.quantumshield.spi.EphemeralCryptoEngine;
 
 import java.util.concurrent.atomic.AtomicReference;
 

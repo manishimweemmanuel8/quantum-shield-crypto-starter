@@ -2,7 +2,7 @@
 
 End-to-end runbook for cutting a release of `quantum-shield-crypto-starter` to Maven Central and publishing the docs site to GitHub Pages.
 
-Target coordinates: `dev.emma:<module>:<version>` — published modules are `core`, `starter`, `adapter-vault`, `adapter-inmemory`. `sample-app` and `benchmarks` are not published.
+Target coordinates: `dev.rukoni:<module>:<version>` — published modules are `core`, `starter`, `adapter-vault`, `adapter-inmemory`. `sample-app` and `benchmarks` are not published.
 
 ---
 
@@ -11,7 +11,7 @@ Target coordinates: `dev.emma:<module>:<version>` — published modules are `cor
 ### 1.1 Sonatype OSSRH namespace
 
 1. Create a Sonatype Jira account: <https://issues.sonatype.org>.
-2. Open a "New Project" ticket requesting the namespace `dev.emma`.
+2. Open a "New Project" ticket requesting the namespace `dev.rukoni`.
 3. Prove ownership of `emma.dev` (TXT DNS record) — or use a GitHub-based namespace like `io.github.emma-labs` if you don't own the domain.
 4. Wait for approval (usually <2 business days).
 
@@ -93,7 +93,7 @@ Or pull it into a throwaway Gradle project:
 
 ```kotlin
 repositories { mavenCentral() }
-dependencies { implementation("dev.emma:starter:1.0.0") }
+dependencies { implementation("dev.rukoni:starter:1.0.0") }
 ```
 
 ---
@@ -112,7 +112,7 @@ Consumers add:
 repositories {
     maven("https://s01.oss.sonatype.org/content/repositories/snapshots/")
 }
-dependencies { implementation("dev.emma:starter:1.1.0-SNAPSHOT") }
+dependencies { implementation("dev.rukoni:starter:1.1.0-SNAPSHOT") }
 ```
 
 ---
@@ -140,11 +140,11 @@ mkdocs serve
 repositories { mavenCentral() }
 
 dependencies {
-    implementation("dev.emma:starter:1.0.0")
+    implementation("dev.rukoni:starter:1.0.0")
 
     // Pick exactly one KMS adapter:
-    runtimeOnly("dev.emma:adapter-vault:1.0.0")      // production
-    // implementation("dev.emma:adapter-inmemory:1.0.0")  // dev/tests only
+    runtimeOnly("dev.rukoni:adapter-vault:1.0.0")      // production
+    // implementation("dev.rukoni:adapter-inmemory:1.0.0")  // dev/tests only
 }
 ```
 

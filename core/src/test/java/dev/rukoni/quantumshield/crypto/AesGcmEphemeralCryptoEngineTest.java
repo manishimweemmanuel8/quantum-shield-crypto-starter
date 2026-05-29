@@ -1,10 +1,10 @@
-package dev.emma.quantumshield.crypto;
+package dev.rukoni.quantumshield.crypto;
 
-import dev.emma.quantumshield.adapter.inmemory.InMemoryKeyManagerClient;
-import dev.emma.quantumshield.internal.StreamRegistry;
-import dev.emma.quantumshield.spi.EncryptedPayload;
-import dev.emma.quantumshield.spi.EncryptionContext;
-import dev.emma.quantumshield.spi.KeyManagerClient;
+import dev.rukoni.quantumshield.adapter.inmemory.InMemoryKeyManagerClient;
+import dev.rukoni.quantumshield.internal.StreamRegistry;
+import dev.rukoni.quantumshield.spi.EncryptedPayload;
+import dev.rukoni.quantumshield.spi.EncryptionContext;
+import dev.rukoni.quantumshield.spi.KeyManagerClient;
 import net.jqwik.api.ForAll;
 import net.jqwik.api.Property;
 import net.jqwik.api.constraints.Size;

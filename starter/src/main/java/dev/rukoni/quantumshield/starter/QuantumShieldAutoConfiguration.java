@@ -1,10 +1,10 @@
-package dev.emma.quantumshield.starter;
+package dev.rukoni.quantumshield.starter;
 
-import dev.emma.quantumshield.crypto.AesGcmEphemeralCryptoEngine;
-import dev.emma.quantumshield.internal.StreamRegistry;
-import dev.emma.quantumshield.jpa.EphemeralCryptoEngineHolder;
-import dev.emma.quantumshield.spi.EphemeralCryptoEngine;
-import dev.emma.quantumshield.spi.KeyManagerClient;
+import dev.rukoni.quantumshield.crypto.AesGcmEphemeralCryptoEngine;
+import dev.rukoni.quantumshield.internal.StreamRegistry;
+import dev.rukoni.quantumshield.jpa.EphemeralCryptoEngineHolder;
+import dev.rukoni.quantumshield.spi.EphemeralCryptoEngine;
+import dev.rukoni.quantumshield.spi.KeyManagerClient;
 import org.springframework.boot.autoconfigure.AutoConfiguration;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;

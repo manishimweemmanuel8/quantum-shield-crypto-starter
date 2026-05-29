@@ -1,12 +1,12 @@
-package dev.emma.quantumshield.crypto;
+package dev.rukoni.quantumshield.crypto;
 
-import dev.emma.quantumshield.internal.KeyRotationStream;
-import dev.emma.quantumshield.internal.StreamRegistry;
-import dev.emma.quantumshield.spi.EncryptedPayload;
-import dev.emma.quantumshield.spi.EncryptionContext;
-import dev.emma.quantumshield.spi.EphemeralCryptoEngine;
-import dev.emma.quantumshield.spi.KeyManagerClient;
-import dev.emma.quantumshield.spi.StreamKeyHandle;
+import dev.rukoni.quantumshield.internal.KeyRotationStream;
+import dev.rukoni.quantumshield.internal.StreamRegistry;
+import dev.rukoni.quantumshield.spi.EncryptedPayload;
+import dev.rukoni.quantumshield.spi.EncryptionContext;
+import dev.rukoni.quantumshield.spi.EphemeralCryptoEngine;
+import dev.rukoni.quantumshield.spi.KeyManagerClient;
+import dev.rukoni.quantumshield.spi.StreamKeyHandle;
 
 import javax.crypto.Cipher;
 import javax.crypto.spec.GCMParameterSpec;

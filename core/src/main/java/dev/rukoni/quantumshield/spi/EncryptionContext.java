@@ -1,4 +1,4 @@
-package dev.emma.quantumshield.spi;
+package dev.rukoni.quantumshield.spi;
 
 import java.nio.charset.StandardCharsets;
 

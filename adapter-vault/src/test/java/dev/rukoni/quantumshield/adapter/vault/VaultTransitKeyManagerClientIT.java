@@ -1,6 +1,6 @@
-package dev.emma.quantumshield.adapter.vault;
+package dev.rukoni.quantumshield.adapter.vault;
 
-import dev.emma.quantumshield.spi.StreamKeyHandle;
+import dev.rukoni.quantumshield.spi.StreamKeyHandle;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import org.springframework.vault.authentication.TokenAuthentication;

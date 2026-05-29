@@ -1,8 +1,8 @@
-package dev.emma.quantumshield.jpa;
+package dev.rukoni.quantumshield.jpa;
 
-import dev.emma.quantumshield.spi.EncryptedPayload;
-import dev.emma.quantumshield.spi.EncryptionContext;
-import dev.emma.quantumshield.spi.EphemeralCryptoEngine;
+import dev.rukoni.quantumshield.spi.EncryptedPayload;
+import dev.rukoni.quantumshield.spi.EncryptionContext;
+import dev.rukoni.quantumshield.spi.EphemeralCryptoEngine;
 import jakarta.persistence.AttributeConverter;
 
 import java.nio.charset.StandardCharsets;

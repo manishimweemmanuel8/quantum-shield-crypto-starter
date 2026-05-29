@@ -11,7 +11,7 @@ The starter selects an adapter via `quantum-shield.kms.provider`.
 
 ## Authoring a custom adapter
 
-Implement `dev.emma.quantumshield.spi.KeyManagerClient`:
+Implement `dev.rukoni.quantumshield.spi.KeyManagerClient`:
 
 ```java
 public interface KeyManagerClient {

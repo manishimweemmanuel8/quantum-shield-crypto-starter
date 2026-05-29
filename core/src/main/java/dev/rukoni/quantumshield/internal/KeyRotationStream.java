@@ -1,6 +1,6 @@
-package dev.emma.quantumshield.internal;
+package dev.rukoni.quantumshield.internal;
 
-import dev.emma.quantumshield.spi.StreamKeyHandle;
+import dev.rukoni.quantumshield.spi.StreamKeyHandle;
 
 import java.time.Instant;
 

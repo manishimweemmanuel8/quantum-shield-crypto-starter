@@ -1,7 +1,7 @@
-package dev.emma.quantumshield.starter;
+package dev.rukoni.quantumshield.starter;
 
-import dev.emma.quantumshield.adapter.inmemory.InMemoryKeyManagerClient;
-import dev.emma.quantumshield.spi.KeyManagerClient;
+import dev.rukoni.quantumshield.adapter.inmemory.InMemoryKeyManagerClient;
+import dev.rukoni.quantumshield.spi.KeyManagerClient;
 import org.springframework.boot.autoconfigure.AutoConfiguration;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnClass;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;

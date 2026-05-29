@@ -4,18 +4,18 @@
 
 ```kotlin
 dependencies {
-    implementation("dev.emma:starter:1.0.0")
+    implementation("dev.rukoni:starter:1.0.0")
     // pick one adapter:
-    implementation("dev.emma:adapter-inmemory:1.0.0") // dev/test only
-    // runtimeOnly("dev.emma:adapter-vault:1.0.0")    // production
+    implementation("dev.rukoni:adapter-inmemory:1.0.0") // dev/test only
+    // runtimeOnly("dev.rukoni:adapter-vault:1.0.0")    // production
 }
 ```
 
 ## 2. Annotate a JPA field
 
 ```java
-import dev.emma.quantumshield.EphemeralSecure;
-import dev.emma.quantumshield.jpa.EphemeralSecureStringConverter;
+import dev.rukoni.quantumshield.EphemeralSecure;
+import dev.rukoni.quantumshield.jpa.EphemeralSecureStringConverter;
 import jakarta.persistence.*;
 
 @Entity

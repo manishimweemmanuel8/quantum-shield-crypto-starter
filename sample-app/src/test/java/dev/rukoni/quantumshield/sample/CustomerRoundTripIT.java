@@ -1,4 +1,4 @@
-package dev.emma.quantumshield.sample;
+package dev.rukoni.quantumshield.sample;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

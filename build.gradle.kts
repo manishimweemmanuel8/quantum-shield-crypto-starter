@@ -5,7 +5,7 @@ plugins {
 }
 
 allprojects {
-    group = "dev.emma"
+    group = "dev.rukoni"
     version = providers.gradleProperty("version").getOrElse("0.1.0-SNAPSHOT")
 }
 

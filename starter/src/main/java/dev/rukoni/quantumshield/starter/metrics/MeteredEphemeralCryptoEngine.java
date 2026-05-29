@@ -1,8 +1,8 @@
-package dev.emma.quantumshield.starter.metrics;
+package dev.rukoni.quantumshield.starter.metrics;
 
-import dev.emma.quantumshield.spi.EncryptedPayload;
-import dev.emma.quantumshield.spi.EncryptionContext;
-import dev.emma.quantumshield.spi.EphemeralCryptoEngine;
+import dev.rukoni.quantumshield.spi.EncryptedPayload;
+import dev.rukoni.quantumshield.spi.EncryptionContext;
+import dev.rukoni.quantumshield.spi.EphemeralCryptoEngine;
 import io.micrometer.core.instrument.Counter;
 import io.micrometer.core.instrument.MeterRegistry;
 import io.micrometer.core.instrument.Timer;
