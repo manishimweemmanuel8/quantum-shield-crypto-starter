@@ -1,4 +1,4 @@
-package dev.emma.quantumshield.starter;
+package dev.rukoni.quantumshield.starter;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
 
@@ -50,11 +50,8 @@ public class QuantumShieldProperties {
 
     public static class Cache {
         private Duration ttl = Duration.ofMinutes(5);
-        private long maxStreams = 10_000;
 
         public Duration getTtl() { return ttl; }
         public void setTtl(Duration ttl) { this.ttl = ttl; }
-        public long getMaxStreams() { return maxStreams; }
-        public void setMaxStreams(long maxStreams) { this.maxStreams = maxStreams; }
     }
 }
