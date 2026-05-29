@@ -1,0 +1,8 @@
+quantum-shield:
+  kms:
+    provider: vault
+    vault:
+      uri: ${VAULT_URI:http://localhost:8200}
+      token: ${VAULT_TOKEN:root}
+      transit-mount: transit
+      key-name: quantum-shield
